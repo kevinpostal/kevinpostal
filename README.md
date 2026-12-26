@@ -16,7 +16,7 @@ I wrote the connection engine in D so you can close your laptop and pick up the 
 
 [Live demo](https://ircfiber.com/#demo) · [Engine source](https://github.com/ircfiber/engine) · [Android source](https://github.com/ircfiber/android)
 
-![IRC Fiber’s web client showing a channel, member list and unread messages alongside the iPhone chat view](screenshots/irc-fiber.webp)
+![IRC Fiber’s web client showing a channel, member list and unread messages alongside the iPhone chat view](https://cdn.jsdelivr.net/gh/kevinpostal/kevinpostal@b921c5f12a74d404fe694002f7ccb740b326d73f/screenshots/irc-fiber.webp)
 
 ## VANLYFE · Offline maps
 
@@ -24,7 +24,7 @@ I built VANLYFE to help people living in vehicles find water, food pantries and 
 
 [App tour](https://kevinpostal.github.io/vanlife-site/) · [Android release](https://github.com/kevinpostal/vanlife-site/releases/latest) · [Map data](https://github.com/kevinpostal/vanlife-data/blob/gh-pages/manifest.json)
 
-![VANLYFE’s category picker, Los Angeles map, place details with directions, and local weather and air quality](screenshots/vanlyfe.webp)
+![VANLYFE’s category picker, Los Angeles map, place details with directions, and local weather and air quality](https://cdn.jsdelivr.net/gh/kevinpostal/kevinpostal@b921c5f12a74d404fe694002f7ccb740b326d73f/screenshots/vanlyfe.webp)
 
 ## Code samples
 
@@ -35,6 +35,6 @@ I built VANLYFE to help people living in vehicles find water, food pantries and 
 <details>
 <summary>Restroom screenshots on iOS and Android</summary>
 
-![Restroom’s iPhone map and accessibility details, followed by Android search results near Times Square and after panning](screenshots/restroom.webp)
+![Restroom’s iPhone map and accessibility details, followed by Android search results near Times Square and after panning](https://cdn.jsdelivr.net/gh/kevinpostal/kevinpostal@b921c5f12a74d404fe694002f7ccb740b326d73f/screenshots/restroom.webp)
 
 </details>
