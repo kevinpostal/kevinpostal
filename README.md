@@ -9,7 +9,7 @@ I'm a senior software engineer in Los Angeles with 12+ years in Python and Djang
 
 **Open to senior and lead roles:** [Read my résumé](https://cdn.jsdelivr.net/gh/kevinpostal/kevinpostal@main/Kevin-Postal-Resume.pdf) · [Email me](mailto:kevindpostal@gmail.com) · [LinkedIn](https://www.linkedin.com/in/kevinpostal/)
 
-**On this page:** [IRC Fiber](#irc-fiber) · [VANLYFE](#vanlyfe) · [Restroom](#restroom) · [dl-video](#dl-video) · [Experience](#experience) · [Skills](#skills)
+**On this page:** [IRC Fiber](#user-content-irc-fiber) · [VANLYFE](#user-content-vanlyfe) · [Restroom](#user-content-restroom) · [dl-video](#user-content-dl-video) · [Experience](#user-content-experience) · [Skills](#user-content-skills)
 
 ## What I've built
 
